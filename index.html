@@ -1,0 +1,614 @@
+<!DOCTYPE HTML>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portafolio web">
+    <meta name="author" content="Tessia Bizarro">
+    <title>Portafolio web</title>
+    <link rel="stylesheet" href="stylesheet.css">
+
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  </head>
+  <body>
+  	<header>
+		<h1>Tassita</h1>
+    <br>
+    <div class="menu">
+    <nav>
+        <a href="#inicio">inicio</a>|
+        <a href="#acerca"> Acerca </a>|
+        <a href="#portafolio">Portafolio </a>|
+        <a href="#contacto">Contacto </a>
+      </nav>
+    </div>
+
+	</header>
+
+	<div class="layout">
+  <main class="contenedor">
+    <!-- tu contenido -->
+
+      <!-- perfil-->
+      <section id="acerca">
+
+      <img class="perfil" src="Bunny.jpg" alt="Conejito">
+      <h3>Tessia Dariana Bizarro Pestaño</h3>
+        <p>Diseñadora Gráfica</p>
+        <p>Guaymas, Sonora, México</p>
+        <button type="button" class="boton">Mensaje</button>
+        
+          <h3>Acerca de mi trabajo</h3>
+          <p>Soy una diseñadora grafica hago un poco de todo pero me especializo más en: ilustracion digital y tradicional, fotografía a la naturaleza, publicidad y edición multimedia que vendria siendo video y miniaturas.</p>
+        </section>
+
+        <section id="contacto">
+          <h3>Contacto</h3>
+          <a href="mailto:tessiabizarrop@gmail.com" class="correo">
+  tessiabizarrop@gmail.com
+</a>
+<br>
+<p>622 855 7388</p>
+      <div class="redes">
+     <div class="iconos">
+  <a href="https://www.instagram.com/tassitad" class="boton-redes">
+    <i class="fa-brands fa-instagram"></i>
+  </a>
+
+  <a href="https://www.facebook.com/tessia.bizarro" class="boton-redes">
+    <i class="fa-brands fa-facebook"></i>
+  </a>
+
+  <a href="https://wa.me/+52 622 855 7388" class="boton-redes">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+</div>
+        </section>
+  </main>
+
+<div class="top">
+  <section id="inicio">
+    <h2>Previsualización</h2>
+</section>
+
+  <div id="CarouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+
+    <!-- tu carrusel -->
+    <div class="carousel-indicators">
+    <button type="button" data-bs-target="#CarouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#CarouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#CarouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    <button type="button" data-bs-target="#CarouselExampleIndicators" data-bs-slide-to="3" aria-label="Slide 4"></button>
+    <button type="button" data-bs-target="#CarouselExampleIndicators" data-bs-slide-to="4" aria-label="Slide 5"></button>
+    <button type="button" data-bs-target="#CarouselExampleIndicators" data-bs-slide-to="5" aria-label="Slide 6"></button>
+
+  </div>
+<div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="Hades.png" class="d-block w-100" alt="Hades">
+    </div>
+    <div class="carousel-item">
+      <img src="Mural.jpg" class="d-block w-100" alt="Mural">
+    </div>
+    <div class="carousel-item">
+      <img src="Tatto.jpg" class="d-block w-100" alt="Tatto">
+    </div>
+    <div class="carousel-item">
+      <img src="Little moon.jpg" class="d-block w-100" alt="Little moon">
+    </div>
+    <div class="carousel-item">
+      <img src="Aurora-Borealis.jpg" class="d-block w-100" alt="Aurora Boreal">
+    </div>
+    <div class="carousel-item">
+      <img src="Owl.jpg" class="d-block w-100" alt="Owl">
+    </div>
+  </div>
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#CarouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#CarouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+</div>
+
+<section id="portafolio">
+<section class="proyectos">
+
+  <h2>Portafolio</h2>
+  <br>
+
+  <!-- FILTROS -->
+  <div class="filtros">
+    <button onclick="filtrar('todos')">Todos</button>
+    <button onclick="filtrar('Tradicional')">Tradicional</button>
+    <button onclick="filtrar('Digital')">Digital</button>
+  </div>
+
+  <div class="grid-proyectos">
+
+    <div class="card-proyecto" data-categoria="Digital" data-bs-toggle="modal" data-bs-target="#modalProyecto">
+      <img src="Hades.png">
+    </div>
+
+    <div class="card-proyecto" data-categoria="Tradicional" data-bs-toggle="modal" data-bs-target="#modal2Proyecto">
+      <img src="Mural.jpg">
+    </div>
+
+    <div class="card-proyecto" data-categoria="Tradicional" data-bs-toggle="modal" data-bs-target="#modal3Proyecto">
+      <img src="Tatto.jpg">
+    </div>
+
+    <div class="card-proyecto" data-categoria="Digital" data-bs-toggle="modal" data-bs-target="#modal4Proyecto">
+      <img src="Little moon.jpg">
+    </div>
+
+<div class="card-proyecto" data-categoria="Digital" data-bs-toggle="modal" data-bs-target="#modal5Proyecto">
+      <img src="Sky peek.jpg">
+    </div>
+
+    <div class="card-proyecto" data-categoria="Digital" data-bs-toggle="modal" data-bs-target="#modal6Proyecto">
+      <img src="Nebulous.jpg">
+    </div>
+
+<div class="card-proyecto" data-categoria="Digital" data-bs-toggle="modal" data-bs-target="#modal7Proyecto">
+      <img src="Aurora-Borealis.jpg">
+    </div>
+
+<div class="card-proyecto" data-categoria="Digital" data-bs-toggle="modal" data-bs-target="#modal8Proyecto">
+      <img src="Clouds.jpg">
+    </div>
+
+<div class="card-proyecto" data-categoria="Digital" data-bs-toggle="modal" data-bs-target="#modal9Proyecto">
+      <img src="Gateto.gif">
+    </div>
+
+<div class="card-proyecto" data-categoria="Tradicional" data-bs-toggle="modal" data-bs-target="#modal10Proyecto">
+      <img src="Estandarte.jpg">
+    </div>
+
+    <div class="card-proyecto" data-categoria="Tradicional" data-bs-toggle="modal" data-bs-target="#modal11Proyecto">
+      <img src="Dragon tat.jpg">
+    </div>
+
+    <div class="card-proyecto" data-categoria="Tradicional" data-bs-toggle="modal" data-bs-target="#modal12Proyecto">
+      <img src="Feli.jpg">
+    </div>
+
+     <div class="card-proyecto" data-categoria="Tradicional" data-bs-toggle="modal" data-bs-target="#modal13Proyecto">
+      <img src="Skull time.jpg">
+    </div>
+
+    <div class="card-proyecto" data-categoria="Tradicional" data-bs-toggle="modal" data-bs-target="#modal14Proyecto">
+      <img src="Lumine.jpg">
+    </div>
+
+    <div class="card-proyecto" data-categoria="Digital" data-bs-toggle="modal" data-bs-target="#modal15Proyecto">
+      <img src="Spider-man Final.png">
+    </div>
+
+    <div class="card-proyecto" data-categoria="Digital" data-bs-toggle="modal" data-bs-target="#modal16Proyecto">
+      <img src="Springtrap FNAF(1).jpg">
+    </div>
+
+    <div class="card-proyecto" data-categoria="Digital" data-bs-toggle="modal" data-bs-target="#modal17Proyecto">
+      <img src="Paine Megakill.jpg">
+    </div>
+
+<div class="card-proyecto" data-categoria="Tradicional" data-bs-toggle="modal" data-bs-target="#modal18Proyecto">
+      <img src="Forest bunny.jpg">
+    </div>
+
+    <div class="card-proyecto" data-categoria="Tradicional" data-bs-toggle="modal" data-bs-target="#modal19Proyecto">
+      <img src="Bleeding heart.jpg">
+    </div>
+
+    <div class="card-proyecto" data-categoria="Tradicional" data-bs-toggle="modal" data-bs-target="#modal20Proyecto">
+      <img src="Owl.jpg">
+    </div>
+
+  </div>
+
+
+</section>
+
+</div>
+
+<div class="modal fade" id="modalProyecto" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Hades</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <img src="Hades.png" class="img-fluid mb-3">
+        <p>Miniatura que hice para un video sobre el videojuego Hades</p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modal2Proyecto" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Mural</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <img src="Mural.jpg" class="img-fluid mb-3">
+        <p>Mural que hice en la prepa por el dia de la tierra</p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modal3Proyecto" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Tatto</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <img src="Tatto.jpg" class="img-fluid mb-3">
+        <p>Curso de tatuaje</p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modal4Proyecto" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Fotografía de pequeña luna</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <img src="Little moon.jpg" class="img-fluid mb-3">
+        <p>Fotografía que tome durante un paseo</p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modal5Proyecto" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Sky peek</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <img src="Sky peek.jpg" class="img-fluid mb-3">
+        <p>Fotografía que tome durante un paseo</p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modal6Proyecto" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Nebulous</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <img src="Nebulous.jpg" class="img-fluid mb-3">
+        <p>Dibujo digital que hice sobre la ansiedad</p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modal7Proyecto" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Aurora-Borealis</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <img src="Aurora-Borealis.jpg" class="img-fluid mb-3">
+        <p>Dibujo digital que hice sobre la ansiedad social y abrumación</p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modal8Proyecto" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Nubes</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <img src="Clouds.jpg" class="img-fluid mb-3">
+        <p>Foto digital que tome de el cielo</p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modal9Proyecto" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Gateto salvaje</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <img src="Gateto.gif" class="img-fluid mb-3">
+        <p>Foto a gato chismoso que me encontre paseando a mi perrita</p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modal10Proyecto" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Estandarte</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <img src="Estandarte.jpg" class="img-fluid mb-3">
+        <p>Diseño de estandarte hecho a grabado de linóleo</p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modal11Proyecto" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Tatuaje de dragón</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <img src="Dragon tat.jpg" class="img-fluid mb-3">
+        <p>Practica de tatuaje de diseño libre o propio</p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modal12Proyecto" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Retrato de Felipe</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <img src="Feli.jpg" class="img-fluid mb-3">
+        <p>Dibujo semi-realista de Felipe, me gusta mucho dibujarlo</p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modal13Proyecto" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Paso del tiempo</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <img src="Skull time.jpg" class="img-fluid mb-3">
+        <p>Un pequeño trabajo que me pidio mi madre para el almanaque</p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modal14Proyecto" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Lumine</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <img src="Lumine.jpg" class="img-fluid mb-3">
+        <p>Dibujo a plumones de alcohol de el webcomic Lumine</p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modal15Proyecto" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Spider-man Highlights</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <img src="Spider-man Final.png" class="img-fluid mb-3">
+        <p>Miniatura que hice para un video de highlights de el juego Spider-man</p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modal16Proyecto" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">FNAF</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <img src="Springtrap FNAF(1).jpg" class="img-fluid mb-3">
+        <p>Miniatura a video de FNAF por la salida de la primera pelicula</p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modal17Proyecto" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Paine Megakill</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <img src="Paine Megakill.jpg" class="img-fluid mb-3">
+        <p>Miniatura a video de jugada a megakill en arena of valor con el personaje Paine</p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modal18Proyecto" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Forest bunny</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <img src="Forest bunny.jpg" class="img-fluid mb-3">
+        <p>Practica de acuarelas a solo negro</p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modal19Proyecto" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Bleeding heart</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <img src="Bleeding heart.jpg" class="img-fluid mb-3">
+        <p>Practica acuarelas colores análogos</p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modal20Proyecto" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Lechuza</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <img src="Owl.jpg" class="img-fluid mb-3">
+        <p>Dibujo a acuarela a solo tonos azules de una lechuza</p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<script>
+function filtrar(categoria){
+
+  const proyectos = document.querySelectorAll('.card-proyecto');
+  const botones = document.querySelectorAll('.filtros button');
+
+  botones.forEach(boton => boton.classList.remove('activo'));
+
+  event.target.classList.add('activo');
+
+  proyectos.forEach(proyecto => {
+    if(categoria === 'todos'){
+      proyecto.style.display = 'block';
+    } else {
+      if(proyecto.dataset.categoria === categoria){
+        proyecto.style.display = 'block';
+      } else {
+        proyecto.style.display = 'none';
+      }
+    }
+  });
+}
+</script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+</body>
+
+<footer class="footer">
+  <p>© 2026 Tessia Dariana Bizarro. Todos los derechos reservados.</p>
+</footer>
